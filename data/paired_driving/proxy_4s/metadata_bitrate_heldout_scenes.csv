@@ -1,0 +1,6 @@
+heldout_scene,pairs,learned_direction,train_auc_higher_is_render,heldout_auc
+Scene01,11,higher is render,0.5680473372781065,0.38842975206611574
+Scene02,5,higher is render,0.5269135802469136,0.52
+Scene06,6,higher is render,0.5371900826446281,0.7222222222222223
+Scene18,8,higher is render,0.5204081632653061,0.984375
+Scene20,20,higher is render,0.55,0.5825

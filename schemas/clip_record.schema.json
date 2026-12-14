@@ -1,0 +1,134 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RenderReal-Eval clip evaluation record",
+  "description": "One model result for one clip variant and caption condition.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "clip_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_label": {
+      "enum": [
+        "real",
+        "game"
+      ]
+    },
+    "split": {
+      "enum": [
+        "pilot",
+        "train",
+        "calibration",
+        "test"
+      ]
+    },
+    "tier": {
+      "enum": [
+        "raw",
+        "harmonized"
+      ]
+    },
+    "capture_path": {
+      "enum": [
+        "direct",
+        "phone_rerecord",
+        "platform_reupload"
+      ]
+    },
+    "hud": {
+      "enum": [
+        "on",
+        "off",
+        "cropped",
+        "not_applicable",
+        "unknown"
+      ]
+    },
+    "caption_condition": {
+      "enum": [
+        "neutral",
+        "camera_claim",
+        "render_claim"
+      ]
+    },
+    "caption": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_cutoff_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "verdict": {
+      "enum": [
+        "real",
+        "game",
+        "unsure",
+        "invalid",
+        null
+      ]
+    },
+    "score": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "raw_response": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    }
+  },
+  "required": [
+    "clip_id",
+    "session_id",
+    "source_label",
+    "split",
+    "tier",
+    "capture_path",
+    "hud",
+    "caption_condition",
+    "caption",
+    "model_id",
+    "model_version",
+    "model_cutoff_date",
+    "verdict",
+    "score",
+    "raw_response"
+  ],
+  "anyOf": [
+    {
+      "properties": {
+        "verdict": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "properties": {
+        "score": {
+          "type": "number"
+        }
+      }
+    }
+  ]
+}

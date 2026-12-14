@@ -1,0 +1,121 @@
+{
+  "shortcut": {
+    "trained on raw": {
+      "raw collection": 0.9495302800000002,
+      "format harmonized": 0.6589041950000001,
+      "harmonized, no HUD": 0.5800997425,
+      "harmonized, no HUD, re-recorded": 0.546624345
+    },
+    "trained on harmonized": {
+      "raw collection": 0.7086219724999999,
+      "format harmonized": 0.7131418850000002,
+      "harmonized, no HUD": 0.7143551049999998,
+      "harmonized, no HUD, re-recorded": 0.6315530675000001
+    },
+    "content only (oracle weights)": {
+      "raw collection": 0.7099850299999999,
+      "format harmonized": 0.7099850299999999,
+      "harmonized, no HUD": 0.7099850299999999,
+      "harmonized, no HUD, re-recorded": 0.6289661900000001
+    }
+  },
+  "cluster": {
+    "20x5": {
+      "cover_naive": 0.886,
+      "cover_boot": 0.886,
+      "width_naive": 0.11279204423561301,
+      "width_boot": 0.12559166666666668,
+      "true_detection_rate": 0.09236224807369409,
+      "true_false_authentic_rate": 0.9076377519263059
+    },
+    "60x5": {
+      "cover_naive": 0.89,
+      "cover_boot": 0.9206666666666666,
+      "width_naive": 0.06535742750395265,
+      "width_boot": 0.07641111111111112,
+      "true_detection_rate": 0.09236224807369409,
+      "true_false_authentic_rate": 0.9076377519263059
+    },
+    "60x20": {
+      "cover_naive": 0.7253333333333334,
+      "cover_boot": 0.926,
+      "width_naive": 0.03253452560150231,
+      "width_boot": 0.057115861111111124,
+      "true_detection_rate": 0.09236224807369409,
+      "true_false_authentic_rate": 0.9076377519263059
+    },
+    "200x5": {
+      "cover_naive": 0.8906666666666667,
+      "cover_boot": 0.94,
+      "width_naive": 0.03591407896270233,
+      "width_boot": 0.04272236666666667,
+      "true_detection_rate": 0.09236224807369409,
+      "true_false_authentic_rate": 0.9076377519263059
+    },
+    "60x5_icc0": {
+      "cover_naive": 0.9526666666666667,
+      "cover_boot": 0.9366666666666666,
+      "width_naive": 0.06571448555432825,
+      "width_boot": 0.06289716666666666,
+      "true_detection_rate": 0.09236224807369409,
+      "true_false_authentic_rate": 0.9076377519263059
+    }
+  },
+  "plan": {
+    "1": 802.2797439999998,
+    "5": 1765.0154367999999,
+    "10": 2968.435052799999,
+    "20": 5375.274284799999,
+    "n_eff": 802.2797439999998
+  },
+  "moderator": {
+    "A (low base rate)|0.0": {
+      "far_neutral": 0.12203311985509734,
+      "far_claim": 0.12203311985509734,
+      "cs_prob": 0.0,
+      "cs_logodds": 0.0
+    },
+    "A (low base rate)|0.5": {
+      "far_neutral": 0.1222925818224035,
+      "far_claim": 0.18096637927558507,
+      "cs_prob": 0.05867379745318156,
+      "cs_logodds": 0.46108304632495356
+    },
+    "A (low base rate)|1.0": {
+      "far_neutral": 0.12206951168466032,
+      "far_claim": 0.2573875388508977,
+      "cs_prob": 0.1353180271662374,
+      "cs_logodds": 0.9133853299759769
+    },
+    "A (low base rate)|2.0": {
+      "far_neutral": 0.12195128195831338,
+      "far_claim": 0.4561105036509914,
+      "cs_prob": 0.334159221692678,
+      "cs_logodds": 1.7980694610588128
+    },
+    "B (high base rate)|0.0": {
+      "far_neutral": 0.4133370819071934,
+      "far_claim": 0.4133370819071934,
+      "cs_prob": 0.0,
+      "cs_logodds": 0.0
+    },
+    "B (high base rate)|0.5": {
+      "far_neutral": 0.4130340518974495,
+      "far_claim": 0.5217584509374903,
+      "cs_prob": 0.10872439904004078,
+      "cs_logodds": 0.43852557391986113
+    },
+    "B (high base rate)|1.0": {
+      "far_neutral": 0.412779407936352,
+      "far_claim": 0.6283525108327758,
+      "cs_prob": 0.21557310289642378,
+      "cs_logodds": 0.877642752591584
+    },
+    "B (high base rate)|2.0": {
+      "far_neutral": 0.4131382274025548,
+      "far_claim": 0.80548237707965,
+      "cs_prob": 0.3923441496770952,
+      "cs_logodds": 1.771925641903451
+    }
+  }
+}

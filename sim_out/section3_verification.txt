@@ -1,0 +1,29 @@
+Conditional paired log OR: 0.9951; 95% session interval: 0.9324 to 1.0589
+Gaussian FAR:   0.908 (theory 0.908)
+Gaussian AUROC: 0.760 (theory 0.760)
+Paired log OR:  0.99 (95% CI 0.93–1.06)
+Raw-trained detector AUROC: (0.95, 0.66, 0.58, 0.55)
+Cluster detection rate: 9.2%
+Cluster false-authentic rate: 90.8%
+Interval coverage: 73% naive, 93% session bootstrap
+
+PASS: Cell 36 verification checks.
+PASS: All 12 shortcut AUROC entries.
+PASS: Cluster 20 × 5, ICC=0.3: (89, 89, 11.3, 12.6)
+PASS: Cluster 60 × 5, ICC=0.3: (89, 92, 6.5, 7.6)
+PASS: Cluster 60 × 20, ICC=0.3: (73, 93, 3.3, 5.7)
+PASS: Cluster 200 × 5, ICC=0.3: (89, 94, 3.6, 4.3)
+PASS: Cluster 60 × 5, ICC=0.0: (95, 94, 6.6, 6.3)
+PASS: Base-rate precision and sample-size planning.
+PASS: Both moderator examples.
+PASS: Metric edge cases with the current continuity correction.
+
+PASS: Cell 37 verification checks.
+test_conditional_caption_effect (__main__.TestSection3) ... ok
+test_reference_values (__main__.TestSection3) ... ok
+test_tables_and_edge_cases (__main__.TestSection3) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.228s
+
+OK
