@@ -93,7 +93,7 @@ class TestSection3(unittest.TestCase):
         expected_shortcut = {
             "trained on raw": (0.95, 0.66, 0.58, 0.55),
             "trained on harmonized": (0.71, 0.71, 0.71, 0.63),
-            "content only (oracle weights)": (0.71, 0.71, 0.71, 0.63),
+            "content cue alone": (0.71, 0.71, 0.71, 0.63),
         }
 
         shortcut_results = shortcut()

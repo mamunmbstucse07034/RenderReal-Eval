@@ -25,9 +25,9 @@ def shortcut(reps=100, ntr=4000, nte=4000, seed=1):
                 Xt, yt = gen(rng, nte, **tk); res[name][t].append(roc_auc_score(yt, m.decision_function(Xt)))
     out = {d: {t: float(np.mean(v)) for t, v in r.items()} for d, r in res.items()}
     # content-only reference (semantic feature alone)
-    out["content only (oracle weights)"] = {}
+    out["content cue alone"] = {}
     for t, tk in TESTS.items():
-        Xt, yt = gen(np.random.default_rng(9), 20000, **tk); out["content only (oracle weights)"][t] = float(roc_auc_score(yt, Xt[:, 0]))
+        Xt, yt = gen(np.random.default_rng(9), 20000, **tk); out["content cue alone"][t] = float(roc_auc_score(yt, Xt[:, 0]))
     return out
 
 def cluster_ci(S, m, icc, reps=1500, B=200, mu=1.0, seed=2):

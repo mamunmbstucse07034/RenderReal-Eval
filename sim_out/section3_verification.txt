@@ -24,6 +24,6 @@ test_reference_values (__main__.TestSection3) ... ok
 test_tables_and_edge_cases (__main__.TestSection3) ... ok
 
 ----------------------------------------------------------------------
-Ran 3 tests in 5.228s
+Ran 3 tests in 5.053s
 
 OK
